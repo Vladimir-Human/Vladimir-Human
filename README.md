@@ -41,7 +41,7 @@ npx skills add Vladimir-Human/humanizer-ru
 
 <!--RELEASES:START-->
 - **ru-marketplace-mcp** [v3.0.1](https://github.com/Vladimir-Human/ru-marketplace-mcp/releases/tag/v3.0.1) · 4 декабря 2026
-- **humanizer-ru** [v4.5.0](https://github.com/Vladimir-Human/humanizer-ru/releases/tag/v4.4.0) · 10 декабря 2026
+- **humanizer-ru** [v4.5.0](https://github.com/Vladimir-Human/humanizer-ru/releases/tag/v4.5.0) · 10 декабря 2026
 <!--RELEASES:END-->
 
 ## Как я работаю
