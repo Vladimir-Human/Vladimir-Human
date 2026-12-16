@@ -40,7 +40,7 @@ npx skills add Vladimir-Human/humanizer-ru
 ## Свежие релизы
 
 <!--RELEASES:START-->
-- **ru-marketplace-mcp** [v3.0.2](https://github.com/Vladimir-Human/ru-marketplace-mcp/releases/tag/v3.0.2) · 12 декабря 2026
+- **ru-marketplace-mcp** [v3.1.0](https://github.com/Vladimir-Human/ru-marketplace-mcp/releases/tag/v3.1.0) · 16 декабря 2026
 - **humanizer-ru** [v4.5.0](https://github.com/Vladimir-Human/humanizer-ru/releases/tag/v4.5.0) · 10 декабря 2026
 <!--RELEASES:END-->
 
