@@ -55,7 +55,7 @@ npx skills add Vladimir-Human/humanizer-ru
 
 [![stars](https://img.shields.io/github/stars/Vladimir-Human/dot-harness?style=flat&label=%E2%98%85)](https://github.com/Vladimir-Human/dot-harness/stargazers) [![CI](https://img.shields.io/github/actions/workflow/status/Vladimir-Human/dot-harness/ci.yml?branch=main&style=flat&label=CI)](https://github.com/Vladimir-Human/dot-harness/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/Vladimir-Human/dot-harness?style=flat)](https://github.com/Vladimir-Human/dot-harness/releases)
 
-Офлайн-утилита на Node.js 24 без внешних зависимостей и навык агента для подготовки и проверки код-ревью. До записи на диск отсеивает секреты, ведёт очередь передач во встроенном SQLite WAL и отслеживает папку отчётов.
+Офлайн-утилита на Node.js ≥24.15.0 без внешних зависимостей и навык агента для подготовки и проверки код-ревью. До записи на диск проверяет имена файлов и известные шаблоны ключей (упакованный пакет всё равно стоит просмотреть перед отправкой), ведёт очередь передач во встроенном SQLite WAL и отслеживает папку отчётов.
 
 В вернувшемся отчёте сверяет пути, диапазоны строк и хэши SHA-256 с упакованным снимком, а с флагом `--root` отдельно ловит расхождения с текущим рабочим деревом.
 

@@ -9,5 +9,5 @@
   <line x1="48" y1="0" x2="48" y2="400" stroke="#b3312c" stroke-opacity="0.35" stroke-width="2"/>
   <text x="96" y="168" class="disp" font-size="128" font-weight="700" fill="#1b2230">Vladimir</text>
   <text x="96" y="256" class="body" font-size="48" fill="#1b2230">Open-source для ИИ-агентов и проверок</text>
-  <text x="96" y="330" class="body" font-size="44" fill="#4a5468">MCP <tspan fill="#2346a8">·</tspan> agent skills <tspan fill="#2346a8">·</tspan> Rust/WASM <tspan fill="#2346a8">·</tspan> Node.js</text>
+  <text x="96" y="330" class="body" font-size="42" fill="#4a5468">Python <tspan fill="#2346a8">·</tspan> Rust/WASM <tspan fill="#2346a8">·</tspan> Node.js <tspan fill="#2346a8">·</tspan> MCP &amp; skills</text>
 </svg>
