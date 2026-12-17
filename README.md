@@ -55,15 +55,15 @@ npx skills add Vladimir-Human/humanizer-ru
 
 [![stars](https://img.shields.io/github/stars/Vladimir-Human/dot-harness?style=flat&label=%E2%98%85)](https://github.com/Vladimir-Human/dot-harness/stargazers) [![CI](https://img.shields.io/github/actions/workflow/status/Vladimir-Human/dot-harness/ci.yml?branch=main&style=flat&label=CI)](https://github.com/Vladimir-Human/dot-harness/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/Vladimir-Human/dot-harness?style=flat)](https://github.com/Vladimir-Human/dot-harness/releases)
 
-Локальный CLI на Node.js ≥24.15.0 без внешних зависимостей и навык агента для удобной работы с параллельными субагентами OpenAI Dots (`chatgpt.com/dots`) и любыми внешними ревьюерами. Позволяет разгружать локальную квоту Codex на тяжёлые многофайловые аудиты (в рамках текущих лимитов OpenAI): до записи на диск проверяет имена файлов и известные шаблоны ключей, режет код на компактные срезы, ведёт очередь передач в SQLite WAL и отслеживает папку отчётов.
+Независимый неофициальный локальный CLI на Node.js ≥24.15.0 без внешних npm-зависимостей и навык агента для работы со **всеми моделями GPT через параллельных субагентов OpenAI Dots (`chatgpt.com/dots`)**, включая `GPT-6.3 Astra Max / Persistent` и `GPT-6.2`, а также с любыми другими ревьюерами. Сейчас параллельные субагенты Dots работают в отдельном пуле вне локальной 5-часовой и недельной квоты Codex CLI (ручная передача файлов; выбор модели и лимиты определяет OpenAI по текущим правилам и вашему тарифу). До записи на диск утилита проверяет имена файлов и типовые шаблоны ключей, режет код на компактные срезы, ведёт очередь передач в SQLite WAL и отслеживает папку отчётов.
 
-В вернувшемся отчёте сверяет пути, диапазоны строк и хэши SHA-256 с упакованным снимком, а с флагом `--root` отдельно ловит расхождения с текущим рабочим деревом.
+В вернувшемся отчёте сверяет пути, диапазоны строк и хэши SHA-256 с упакованным снимком. С флагом `--root` дополнительно проверяет живое рабочее дерево, а с `--root --separate-drift` выделяет чистые локальные правки отдельным кодом `3`.
 
 ```bash
 npx skills add Vladimir-Human/dot-harness
 ```
 
-Проверить три сценария сверки цитат без сети и ключей можно локально через `node examples/catch.mjs --ask`, готовый архив лежит в [последнем релизе](https://github.com/Vladimir-Human/dot-harness/releases/latest).
+Команда выше ставит навык по сети. Чтобы офлайн без сети и ключей проверить три сценария сверки цитат, клонируйте репозиторий или распакуйте архив из [последнего релиза](https://github.com/Vladimir-Human/dot-harness/releases/latest) и запустите внутри `node examples/catch.mjs --ask`.
 
 ## Свежие релизы
 
