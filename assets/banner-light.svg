@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-  <title id="t">Vladimir · open-source для ИИ-агентов в рунете</title>
-  <desc id="d">MCP-серверы и agent skills, Python. Проекты ru-marketplace-mcp и humanizer-ru.</desc>
+  <title id="t">Vladimir · open-source для ИИ-агентов и проверок</title>
+  <desc id="d">MCP-серверы, agent skills и fail-closed песочницы на Python, Rust и Node.js. Проекты ru-marketplace-mcp, humanizer-ru, spec-bank и dot-harness.</desc>
   <style>
     .disp { font-family: "Literata", "PT Serif", Georgia, "Times New Roman", serif; }
     .body { font-family: "Golos Text", "PT Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
@@ -8,6 +8,6 @@
   <rect width="1200" height="400" rx="24" fill="#f7f8fa"/>
   <line x1="48" y1="0" x2="48" y2="400" stroke="#b3312c" stroke-opacity="0.35" stroke-width="2"/>
   <text x="96" y="168" class="disp" font-size="128" font-weight="700" fill="#1b2230">Vladimir</text>
-  <text x="96" y="256" class="body" font-size="48" fill="#1b2230">Open-source для ИИ-агентов в рунете</text>
-  <text x="96" y="330" class="body" font-size="44" fill="#4a5468">MCP-серверы <tspan fill="#2346a8">·</tspan> agent skills <tspan fill="#2346a8">·</tspan> Python</text>
+  <text x="96" y="256" class="body" font-size="48" fill="#1b2230">Open-source для ИИ-агентов и проверок</text>
+  <text x="96" y="330" class="body" font-size="44" fill="#4a5468">MCP <tspan fill="#2346a8">·</tspan> agent skills <tspan fill="#2346a8">·</tspan> Rust/WASM <tspan fill="#2346a8">·</tspan> Node.js</text>
 </svg>
