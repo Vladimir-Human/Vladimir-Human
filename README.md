@@ -70,8 +70,8 @@ npx skills add Vladimir-Human/dot-harness
 <!--RELEASES:START-->
 - **ru-marketplace-mcp** [v3.1.0](https://github.com/Vladimir-Human/ru-marketplace-mcp/releases/tag/v3.1.0) · 16 декабря 2026
 - **humanizer-ru** [v4.5.0](https://github.com/Vladimir-Human/humanizer-ru/releases/tag/v4.5.0) · 10 декабря 2026
-- **spec-bank** [v0.2.0](https://github.com/Vladimir-Human/spec-bank/releases/tag/v0.2.0) · 17 декабря 2026
-- **dot-harness** [v0.1.1](https://github.com/Vladimir-Human/dot-harness/releases/tag/v0.1.1) · 17 декабря 2026
+- **spec-bank** [v0.2.1](https://github.com/Vladimir-Human/spec-bank/releases/tag/v0.2.1) · 18 декабря 2026
+- **dot-harness** [v0.2.0](https://github.com/Vladimir-Human/dot-harness/releases/tag/v0.2.0) · 18 декабря 2026
 <!--RELEASES:END-->
 
 ## Как я работаю
