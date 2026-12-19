@@ -85,3 +85,5 @@ npx skills add Vladimir-Human/dot-harness
 Баги и вопросы в issues: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/issues), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/issues), [spec-bank](https://github.com/Vladimir-Human/spec-bank/issues), [dot-harness](https://github.com/Vladimir-Human/dot-harness/issues).
 
 Идеи и обсуждения в Discussions: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/discussions), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/discussions), [spec-bank](https://github.com/Vladimir-Human/spec-bank/discussions), [dot-harness](https://github.com/Vladimir-Human/dot-harness/discussions).
+
+Короткие технические разборы и заметки о релизах: [X (@Vladimir_Human)](https://x.com/Vladimir_Human).
