@@ -65,6 +65,12 @@ npx skills add Vladimir-Human/dot-harness
 
 Команда выше ставит навык по сети. Чтобы офлайн без сети и ключей проверить три сценария сверки цитат, клонируйте репозиторий или распакуйте архив из [последнего релиза](https://github.com/Vladimir-Human/dot-harness/releases/latest) и запустите внутри `node examples/catch.mjs --ask`.
 
+### [fifine-a6v-rgb-off](https://github.com/Vladimir-Human/fifine-a6v-rgb-off)
+
+[![stars](https://img.shields.io/github/stars/Vladimir-Human/fifine-a6v-rgb-off?style=flat&label=%E2%98%85)](https://github.com/Vladimir-Human/fifine-a6v-rgb-off/stargazers) [![CI](https://img.shields.io/github/actions/workflow/status/Vladimir-Human/fifine-a6v-rgb-off/ci.yml?branch=main&style=flat&label=CI)](https://github.com/Vladimir-Human/fifine-a6v-rgb-off/actions/workflows/ci.yml) [![release](https://img.shields.io/github/v/release/Vladimir-Human/fifine-a6v-rgb-off?style=flat)](https://github.com/Vladimir-Human/fifine-a6v-rgb-off/releases)
+
+Как погасить подсветку FIFINE AmpliGame A6V и не выключить микрофон. На моём экземпляре с чипом 3S (`0x8056 / 0x06`) камера показала тёмную решётку, а запись звука на 48 кГц продолжалась. В репозитории — скрипт для Windows и команда `Status`, которая проверяет ревизию до переключения подсветки; никаких записей в EEPROM и пайки. Тёмная решётка не означает, что микрофон заглушён.
+
 ## Свежие релизы
 
 <!--RELEASES:START-->
@@ -82,8 +88,8 @@ npx skills add Vladimir-Human/dot-harness
 
 ## Связаться
 
-Баги и вопросы в issues: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/issues), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/issues), [spec-bank](https://github.com/Vladimir-Human/spec-bank/issues), [dot-harness](https://github.com/Vladimir-Human/dot-harness/issues).
+Баги и вопросы в issues: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/issues), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/issues), [spec-bank](https://github.com/Vladimir-Human/spec-bank/issues), [dot-harness](https://github.com/Vladimir-Human/dot-harness/issues), [fifine-a6v-rgb-off](https://github.com/Vladimir-Human/fifine-a6v-rgb-off/issues).
 
-Идеи и обсуждения в Discussions: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/discussions), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/discussions), [spec-bank](https://github.com/Vladimir-Human/spec-bank/discussions), [dot-harness](https://github.com/Vladimir-Human/dot-harness/discussions).
+Идеи и обсуждения в Discussions: [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp/discussions), [humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru/discussions), [spec-bank](https://github.com/Vladimir-Human/spec-bank/discussions), [dot-harness](https://github.com/Vladimir-Human/dot-harness/discussions), [fifine-a6v-rgb-off](https://github.com/Vladimir-Human/fifine-a6v-rgb-off/discussions).
 
 Короткие технические разборы и заметки о релизах: [X (@Vladimir_Human)](https://x.com/Vladimir_Human).
